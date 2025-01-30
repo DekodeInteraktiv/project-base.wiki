@@ -54,7 +54,7 @@ Then updated Custom Block Margin setup correspondingly with the same gaps and up
     'small' => [
       ...$gaps['50'],
     ],
-      'normal' => [],
+    'normal' => [],
   ];
 } );
 
