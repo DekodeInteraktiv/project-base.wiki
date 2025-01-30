@@ -1,4 +1,4 @@
-Project Base ships with Custom Block Margins `v3` by default. This extension will override [Block Spacing API](https://developer.wordpress.org/news/2023/03/22/everything-you-need-to-know-about-spacing-in-block-themes/) for all containers with inner blocks in flow layout, including the root container (Post Content), Group, Column, Media and Text, Cover, T2 Accordion, T2 Factbox, T2 Infobox, T2 Simple Media and Text, T2 Tabs etc …) and enforce the same block spacing rules everywhere.
+Project Base ships with Custom Block Margins `v3` by default. This extension will override [Block Spacing API](https://developer.wordpress.org/news/2023/03/22/everything-you-need-to-know-about-spacing-in-block-themes/) for all containers with inner blocks in flow layout, including the root container (Post Content), Group, Column, Media and Text, Cover, T2 Accordion, T2 Factbox, T2 Infobox, T2 Simple Media and Text, T2 Tabs etc …) and enforce the same block spacing rules everywhere. ([All current containers](https://github.com/DekodeInteraktiv/T2/blob/main/packages/extension-library/src/custom-block-margin/v3.php#L32))
 
 ## Getting started guide
 Set the new version in `t2.json` (Assuming you are using the [default spacing scale](https://fullsiteediting.com/lessons/theme-json-layout-and-spacing-options/#h-how-to-use-the-default-spacing-scale) in your `theme.json`)
@@ -74,7 +74,7 @@ For reference, this is the current default spacing scale in WordPress:
 | `–wp–preset–spacing–80` | 5.06rem | 2X-Large |
 
 ### Add/remove block containers:
-Use the `t2/custom_block_margin/v3/containers` filter to add or remove containers.
+Use the `t2/custom_block_margin/v3/containers` filter to add or remove containers. ([All current containers](https://github.com/DekodeInteraktiv/T2/blob/main/packages/extension-library/src/custom-block-margin/v3.php#L32))
 
 ```php
 \add_filter( 't2/custom_block_margin/v3/containers', function ( array $containers ): array {
